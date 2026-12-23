@@ -77,6 +77,13 @@ section { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
 .ambients figcaption { margin-top: 1rem; color: var(--muted); max-width: 32rem; }
 .ambients h3 { color: var(--text); font-size: 1.4rem; }
 
+/* Una sola compra */
+.once { text-align: center; padding-bottom: 0; }
+.once .in > * { margin-inline: auto; }
+.once h2 { max-width: 44rem; }
+.once p { max-width: 36rem; margin-bottom: 0; font-size: 1.2rem; color: var(--muted); text-wrap: balance; }
+.once .in::after { content: ""; display: block; width: 4rem; height: 3px; margin: 2rem auto 0; border-radius: 3px; background: var(--ember); }
+
 /* Preguntas */
 .qa { max-width: 50rem; }
 .qa details { border-top: 1px solid var(--rule); }
