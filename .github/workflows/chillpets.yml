@@ -14,7 +14,7 @@ jobs:
           ok=0
           for p in "" en/ privacidad/ terminos/; do
             u="https://stavitian.github.io/chillpets/$p"
-            if curl -fsSL --retry 3 --retry-delay 20 --retry-all-errors -m 30 "$u" | grep -q "ChillPets"; then echo "bien  $u"; else echo "::error::No abre $u"; ok=1; fi
+            if curl -fsSL --retry 3 --retry-delay 20 --retry-all-errors -m 30 -o pagina.html "$u" && grep -q "ChillPets" pagina.html; then echo "bien  $u"; else echo "::error::No abre $u"; ok=1; fi
           done
           s=$(curl -fsSL -m 30 https://status.revenuecat.com/api/v2/status.json | jq -r .status.indicator || echo none)
           case "$s" in major|critical) echo "::error::RevenueCat (compras) informa una caída: $s"; ok=1;; *) echo "bien  RevenueCat: $s";; esac
