@@ -3,192 +3,343 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ChillPets: cuidado de mascotas para perros, gatos, reptiles, aves y peces</title>
-  <meta name="description" content="ChillPets junta el cuidado de toda la casa en una sola lista: comida, medicación, salud, hábitat, gastos y familia, en iPhone, iPad y Android. Gratis para una mascota; Plus suma todas tus mascotas.">
-  <meta name="theme-color" content="#12140f">
+  <title>ChillPets: cuidado de mascotas para perros, gatos y exóticos</title>
+  <meta name="description" content="Comida, medicación, hábitat, salud y gastos de todas tus mascotas en una sola lista, para iPhone, iPad y Android. Sin cuenta, sin servidor y sin publicidad.">
+  <meta name="theme-color" content="#ffcb45" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#4a3812" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://stavitian.github.io/chillpets/">
   <link rel="alternate" hreflang="es" href="https://stavitian.github.io/chillpets/">
   <link rel="alternate" hreflang="en" href="https://stavitian.github.io/chillpets/en/">
   <link rel="alternate" hreflang="x-default" href="https://stavitian.github.io/chillpets/en/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Santiago Tavitian">
-  <meta property="og:locale" content="es_ES">
-  <meta property="og:title" content="ChillPets: cuidado de mascotas para perros, gatos, reptiles, aves y peces">
-  <meta property="og:description" content="ChillPets junta el cuidado de toda la casa en una sola lista: comida, medicación, salud, hábitat, gastos y familia, en iPhone, iPad y Android. Gratis para una mascota; Plus suma todas tus mascotas.">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:title" content="ChillPets: cuidado de mascotas para perros, gatos y exóticos">
+  <meta property="og:description" content="Comida, medicación, hábitat, salud y gastos de todas tus mascotas en una sola lista, para iPhone, iPad y Android. Sin cuenta, sin servidor y sin publicidad.">
   <meta property="og:url" content="https://stavitian.github.io/chillpets/">
   <meta property="og:image" content="https://stavitian.github.io/chillpets/img/og.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="ChillPets: un perro dibujado sobre fondo amarillo, con el texto «Pet care for the whole home. Dogs, cats, reptiles &amp; more»">
+  <meta property="og:image:alt" content="Un gecko, un gato, un perro, un loro y un conejo de fieltro sobre fondo amarillo, con el texto «ChillPets. El cuidado de toda la casa, en una sola lista»">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/chillpets/img/icon-180.png" type="image/png">
   <link rel="apple-touch-icon" href="/chillpets/img/icon-180.png">
-  <link rel="stylesheet" href="/assets/site.css">
-  <link rel="stylesheet" href="/assets/chillpets.css?v=1">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "ChillPets", "operatingSystem": "iOS, iPadOS, Android", "applicationCategory": "LifestyleApplication", "inLanguage": "es", "description": "ChillPets junta el cuidado de toda la casa en una sola lista: comida, medicación, salud, hábitat, gastos y familia, en iPhone, iPad y Android. Gratis para una mascota; Plus suma todas tus mascotas.", "image": "https://stavitian.github.io/chillpets/img/icon-512.webp", "author": {"@type": "Person", "name": "Santiago Tavitian", "url": "https://stavitian.github.io/"}}</script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿ChillPets es gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. La versión gratis incluye una mascota con recordatorios, historial, tarjeta de emergencia y exportación, y hasta 10 documentos por mascota."}}, {"@type": "Question", "name": "¿Qué suma Plus?", "acceptedAnswer": {"@type": "Answer", "text": "Todas tus mascotas, documentos sin límite y la familia compartida."}}, {"@type": "Question", "name": "¿Cómo se paga Plus?", "acceptedAnswer": {"@type": "Answer", "text": "Por mes, por año o con un pago único, sin suscripción. El precio se muestra en la app antes de comprar."}}, {"@type": "Question", "name": "¿Qué pasa si dejo Plus?", "acceptedAnswer": {"@type": "Answer", "text": "No se borra nada: elegís una mascota activa y las demás quedan en solo lectura. Los avisos de medicación, vacunas y turnos siguen."}}, {"@type": "Question", "name": "¿Los demás de la familia tienen que pagar Plus?", "acceptedAnswer": {"@type": "Answer", "text": "No. Se invita con un código y alcanza con que una persona tenga Plus."}}, {"@type": "Question", "name": "¿Necesito una cuenta o internet?", "acceptedAnswer": {"@type": "Answer", "text": "No. Tus datos quedan en tu teléfono. La cuenta solo hace falta para compartir con la familia."}}, {"@type": "Question", "name": "¿Sirve para reptiles, aves o peces?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Está pensada para todas las especies: incluye temperatura, humedad, mudas y equipo para reptiles, ranas y tarántulas, y temperatura del agua, pH, amoníaco, nitrito y nitrato para acuarios."}}, {"@type": "Question", "name": "¿Calcula dosis o me dice qué darle a mi mascota?", "acceptedAnswer": {"@type": "Answer", "text": "No. ChillPets registra y recuerda. No diagnostica ni calcula dosis: seguí siempre las indicaciones de tu veterinario."}}, {"@type": "Question", "name": "¿En qué dispositivos funciona?", "acceptedAnswer": {"@type": "Answer", "text": "En iPhone, iPad y Android. La familia funciona entre iPhone y Android."}}, {"@type": "Question", "name": "¿Cuándo sale?", "acceptedAnswer": {"@type": "Answer", "text": "Próximamente en App Store y Google Play."}}]}</script>
+  <link rel="preload" href="/chillpets/fonts/geologica-bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="/assets/chillpets.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "ChillPets", "url": "https://stavitian.github.io/chillpets/", "operatingSystem": "iOS 18, iPadOS 18, Android 8.0", "applicationCategory": "LifestyleApplication", "inLanguage": "es", "description": "Comida, medicación, hábitat, salud y gastos de todas tus mascotas en una sola lista, para iPhone, iPad y Android. Sin cuenta, sin servidor y sin publicidad.", "image": "https://stavitian.github.io/chillpets/img/icon-512.webp", "author": {"@type": "Person", "name": "Santiago Tavitian", "url": "https://stavitian.github.io/"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es", "mainEntity": [{"@type": "Question", "name": "¿ChillPets es gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, para una mascota: recordatorios, historial, hábitat, salud, gastos, actividades, estrellas, tarjeta de emergencia, exportación y hasta 10 documentos. Plus es opcional."}}, {"@type": "Question", "name": "¿Cuánto cuesta Plus?", "acceptedAnswer": {"@type": "Answer", "text": "El precio se muestra en la app antes de comprar. Se puede pagar por mes, por año o una sola vez, sin suscripción."}}, {"@type": "Question", "name": "¿Necesito una cuenta o internet?", "acceptedAnswer": {"@type": "Answer", "text": "No. Todo queda en tu teléfono y los avisos funcionan sin conexión. La app solo usa internet para Plus: consultar el estado de la compra."}}, {"@type": "Question", "name": "¿Puedo usarla en dos teléfonos a la vez?", "acceptedAnswer": {"@type": "Answer", "text": "No: los datos no se sincronizan entre teléfonos. Podés pasar todo a otro teléfono con una copia, que reemplaza lo que haya en él. En un mismo teléfono, con Plus, cada persona puede tocar su nombre antes de marcar."}}, {"@type": "Question", "name": "¿Sirve para reptiles, aves o peces?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Tiene temperatura, humedad, mudas y equipo para reptiles, ranas y tarántulas, y temperatura del agua, pH, amoníaco, nitrito y nitrato para acuarios. Si tu especie no está en la lista, elegís «Otra especie»."}}, {"@type": "Question", "name": "¿Calcula dosis o me dice qué valores son buenos?", "acceptedAnswer": {"@type": "Answer", "text": "No. ChillPets registra y recuerda. Las dosis, las porciones y los rangos los cargás vos, con lo que te indicó tu veterinario."}}, {"@type": "Question", "name": "¿Es una app para chicos?", "acceptedAnswer": {"@type": "Answer", "text": "Está pensada para personas adultas y su casa. Los chicos pueden ayudar: cada botón dice con palabras qué hace."}}, {"@type": "Question", "name": "¿Qué pasa si dejo Plus?", "acceptedAnswer": {"@type": "Answer", "text": "No se borra nada. Elegís una mascota activa y las demás quedan en solo lectura. Los avisos de medicación, vacunas y turnos siguen para todas."}}, {"@type": "Question", "name": "¿Qué teléfono necesito?", "acceptedAnswer": {"@type": "Answer", "text": "Un iPhone o iPad con iOS o iPadOS 18, o un teléfono con Android 8.0, o versiones posteriores."}}, {"@type": "Question", "name": "¿Cuándo sale?", "acceptedAnswer": {"@type": "Answer", "text": "Próximamente en App Store y Google Play."}}]}</script>
 </head>
-<body class="landing">
-  <a class="skip" href="#contenido">Saltar al contenido</a>
-  <header class="site-header">
-    <a class="home" href="/">Santiago Tavitian</a>
-    <nav aria-label="ChillPets">
-      <a href="/chillpets/" aria-current="page">ChillPets</a>
-      <a href="/chillpets/privacidad/">Privacidad</a>
-      <a href="/chillpets/terminos/">Términos</a>
-      <a class="lang" href="/chillpets/en/" hreflang="en" lang="en">English</a>
-    </nav>
+<body>
+<a class="skip" href="#funciones">Saltar al contenido</a>
+
+<div class="hero">
+  <header class="in top">
+    <a class="brand" href="/chillpets/"><img src="/chillpets/img/icon-120.webp" width="44" height="44" alt="">ChillPets</a>
+    <nav aria-label="Secciones"><ul>
+      <li><a href="#funciones">Qué hace</a></li>
+      <li><a href="#especies">Especies</a></li>
+      <li><a href="#planes">Gratis y Plus</a></li>
+      <li><a href="#preguntas">Preguntas</a></li>
+    </ul></nav>
+    <a href="/chillpets/en/" hreflang="en" lang="en">English</a>
   </header>
+  <div class="in hero-in">
+    <div class="hero-copy">
+      <h1>El cuidado de toda la casa, en una sola lista</h1>
+      <p class="lead">Un perro que toma una pastilla, un gecko que está mudando y un pez al que hay que cambiarle el agua. ChillPets te avisa qué toca y guarda lo que ya hiciste, sin cuenta y en tu teléfono.</p>
+      <a class="btn" href="#funciones">Ver todo lo que hace</a>
+      <ul class="soon">
+        <li><strong>Próximamente en App Store</strong>iPhone y iPad, iOS 18 o posterior</li>
+        <li><strong>Próximamente en Google Play</strong>Android 8.0 o posterior</li>
+      </ul>
+    </div>
+    <div class="hero-phone"><div class="phone"><picture><source media="(prefers-color-scheme: dark)" type="image/webp" srcset="/chillpets/img/app-hoy-oscuro-360.webp 360w, /chillpets/img/app-hoy-oscuro-720.webp 720w" sizes="(max-width: 48rem) 17rem, 19rem"><source type="image/webp" srcset="/chillpets/img/app-hoy-360.webp 360w, /chillpets/img/app-hoy-720.webp 720w" sizes="(max-width: 48rem) 17rem, 19rem"><img src="/chillpets/img/app-hoy.jpg" width="720" height="1565" alt="Pantalla Hoy en iPhone: faltan 7 tareas, con las gotas para oídos de Toto destacadas y los botones Hecho y No se hizo." fetchpriority="high"></picture></div></div>
+    <div class="crew"><picture><source media="(prefers-color-scheme: dark)" type="image/webp" srcset="/chillpets/img/pet-gato-duerme-200.webp 200w, /chillpets/img/pet-gato-duerme-440.webp 440w" sizes="11rem"><source type="image/webp" srcset="/chillpets/img/pet-gato-200.webp 200w, /chillpets/img/pet-gato-440.webp 440w" sizes="11rem"><img src="/chillpets/img/pet-gato.png" width="440" height="440" alt=""></picture><picture><source media="(prefers-color-scheme: dark)" type="image/webp" srcset="/chillpets/img/pet-perro-duerme-200.webp 200w, /chillpets/img/pet-perro-duerme-440.webp 440w" sizes="11rem"><source type="image/webp" srcset="/chillpets/img/pet-perro-200.webp 200w, /chillpets/img/pet-perro-440.webp 440w" sizes="11rem"><img src="/chillpets/img/pet-perro.png" width="440" height="440" alt=""></picture><picture><source type="image/webp" srcset="/chillpets/img/pet-gecko-200.webp 200w, /chillpets/img/pet-gecko-440.webp 440w" sizes="11rem"><img src="/chillpets/img/pet-gecko.png" width="440" height="440" alt=""></picture><picture><source media="(prefers-color-scheme: dark)" type="image/webp" srcset="/chillpets/img/pet-conejo-duerme-200.webp 200w, /chillpets/img/pet-conejo-duerme-440.webp 440w" sizes="11rem"><source type="image/webp" srcset="/chillpets/img/pet-conejo-200.webp 200w, /chillpets/img/pet-conejo-440.webp 440w" sizes="11rem"><img src="/chillpets/img/pet-conejo.png" width="440" height="440" alt=""></picture><picture><source media="(prefers-color-scheme: dark)" type="image/webp" srcset="/chillpets/img/pet-loro-duerme-200.webp 200w, /chillpets/img/pet-loro-duerme-440.webp 440w" sizes="11rem"><source type="image/webp" srcset="/chillpets/img/pet-loro-200.webp 200w, /chillpets/img/pet-loro-440.webp 440w" sizes="11rem"><img src="/chillpets/img/pet-loro.png" width="440" height="440" alt=""></picture></div>
+  </div>
+</div>
 
-  <main id="contenido">
-    <section class="hero">
-      <div class="in hero-in">
-        <div class="hero-text">
-          <p class="brand"><img src="/chillpets/img/icon-120.webp" srcset="/chillpets/img/icon-120.webp 120w, /chillpets/img/icon-240.webp 240w" sizes="56px" width="56" height="56" alt="">ChillPets</p>
-          <h1>El cuidado de toda la casa, en una sola lista</h1>
-          <p class="tagline">Perros, gatos y exóticos</p>
-          <p>Un perro que toma una pastilla, un gecko que está mudando y un pez al que hay que cambiarle el agua. ChillPets junta el cuidado de toda la casa en una sola lista, para todas las especies.</p>
-          <ul class="cta">
-          <li><span class="soon"><strong>Próximamente · App Store</strong>iPhone y iPad</span></li>
-          <li><span class="soon"><strong>Próximamente · Google Play</strong>Android</span></li>
-        </ul>
-          <p class="fine">Gratis para una mascota, con Plus opcional. Sin cuenta, sin internet y sin publicidad.</p>
-        </div>
-        <div class="hero-phones">
-          <picture><source type="image/webp" srcset="/chillpets/img/ios-1-today-330.webp 330w, /chillpets/img/ios-1-today-660.webp 660w" sizes="(max-width: 48rem) 30vw, 16vw"><img src="/chillpets/img/ios-1-today-540.jpg" width="540" height="1173" alt="Captura de ChillPets en iPhone: pantalla Hoy con las mascotas de la casa (Tinta, Tino, Luna, Kiwi y Sol), los cuidados que quedan y las gotas para los oídos de Luna." fetchpriority="high"></picture><picture><source type="image/webp" srcset="/chillpets/img/ios-2-openhabitat-330.webp 330w, /chillpets/img/ios-2-openhabitat-660.webp 660w" sizes="(max-width: 48rem) 30vw, 16vw"><img src="/chillpets/img/ios-2-openhabitat-540.jpg" width="540" height="1173" alt="Captura de ChillPets en iPhone: hábitat de Sol, un gecko leopardo, con lado cálido, lado fresco y humedad comparados con los rangos cargados por el dueño." fetchpriority="high"></picture><picture><source type="image/webp" srcset="/chillpets/img/ios-3-familyin-330.webp 330w, /chillpets/img/ios-3-familyin-660.webp 660w" sizes="(max-width: 48rem) 30vw, 16vw"><img src="/chillpets/img/ios-3-familyin-540.jpg" width="540" height="1173" alt="Captura de ChillPets en iPhone: pantalla de familia con quiénes cuidan, invitación por código y el registro de quién hizo cada cuidado." fetchpriority="high"></picture>
-        </div>
+<main>
+<section class="index" id="funciones">
+  <div class="in">
+    <h2>Todo lo que hace</h2>
+    <ul>
+      <li><a href="#hoy"><img src="/chillpets/img/obj-lista.webp" width="42" height="42" alt="" loading="lazy" decoding="async">Hoy</a></li>
+      <li><a href="#especies"><img src="/chillpets/img/obj-casa.webp" width="42" height="42" alt="" loading="lazy" decoding="async">Especies</a></li>
+      <li><a href="#habitat"><img src="/chillpets/img/obj-termometro.webp" width="42" height="42" alt="" loading="lazy" decoding="async">Hábitat</a></li>
+      <li><a href="#acuario"><img src="/chillpets/img/obj-gota.webp" width="42" height="42" alt="" loading="lazy" decoding="async">Acuario</a></li>
+      <li><a href="#medicacion"><img src="/chillpets/img/obj-pastilla.webp" width="42" height="42" alt="" loading="lazy" decoding="async">Medicación</a></li>
+      <li><a href="#comida"><img src="/chillpets/img/obj-alimento.webp" width="42" height="42" alt="" loading="lazy" decoding="async">Comida</a></li>
+      <li><a href="#salud"><img src="/chillpets/img/obj-estetoscopio.webp" width="42" height="42" alt="" loading="lazy" decoding="async">Salud</a></li>
+      <li><a href="#gastos"><img src="/chillpets/img/obj-monedas.webp" width="42" height="42" alt="" loading="lazy" decoding="async">Gastos</a></li>
+      <li><a href="#actividades"><img src="/chillpets/img/obj-correa.webp" width="42" height="42" alt="" loading="lazy" decoding="async">Actividades</a></li>
+      <li><a href="#estrellas"><img src="/chillpets/img/obj-estrella.webp" width="42" height="42" alt="" loading="lazy" decoding="async">Estrellas</a></li>
+      <li><a href="#emergencia"><img src="/chillpets/img/obj-botiquin.webp" width="42" height="42" alt="" loading="lazy" decoding="async">SOS e informes</a></li>
+      <li><a href="#avisos"><img src="/chillpets/img/obj-campana.webp" width="42" height="42" alt="" loading="lazy" decoding="async">Avisos y widget</a></li>
+    </ul>
+    
+  </div>
+</section>
+
+<section id="hoy">
+  <div class="in today">
+    <div class="copy">
+      <h2>Hoy: qué toca, qué sigue y qué ya está</h2>
+      <p class="lead">Todas tus mascotas en la misma pantalla. Tocás una y ves solo lo suyo.</p>
+      <div class="points"><div><h3>Una sola tarea adelante</h3><p>Primero lo atrasado, después lo próximo. Lo que ya se hizo baja al final.</p></div><div><h3>Un toque en «Hecho»</h3><p>Queda anotado a qué hora se hizo y quién lo marcó. Si te equivocaste, lo deshacés.</p></div><div><h3>¿No se hizo? Contá por qué</h3><p>No quiso comer, está mudando, lo indicó el veterinario. Es opcional y queda en el historial.</p></div><div><h3>Lo que pasó sin horario</h3><p>Comió un premio, tomó agua, hizo pis o caca, se siente mal. Lo anotás en el momento.</p></div></div>
+    </div>
+    <div class="panel aire">
+      <div class="snip bare"><picture><source type="image/webp" srcset="/chillpets/img/det-motivo-400.webp 400w, /chillpets/img/det-motivo-800.webp 800w" sizes="(max-width: 48rem) 85vw, 24rem"><img src="/chillpets/img/det-motivo.jpg" width="800" height="633" alt="Pregunta «¿Por qué no se hizo?» con motivos para tocar: no la aceptó, vomitó, indicación del veterinario, no quedaba, y un campo para otro motivo." loading="lazy" decoding="async"></picture></div>
+      <picture><source media="(prefers-color-scheme: dark)" type="image/webp" srcset="/chillpets/img/pet-gato-duerme-200.webp 200w, /chillpets/img/pet-gato-duerme-440.webp 440w" sizes="11rem"><source type="image/webp" srcset="/chillpets/img/pet-gato-200.webp 200w, /chillpets/img/pet-gato-440.webp 440w" sizes="11rem"><img class="beast" src="/chillpets/img/pet-gato.png" width="440" height="440" alt="" loading="lazy" decoding="async"></picture>
+    </div>
+  </div>
+</section>
+
+<section id="especies" class="tight">
+  <div class="in">
+    <h2>16 especies con su propio dibujo</h2>
+    <p class="lead" style="margin-top:1rem">La especie decide qué se sigue. La ficha de un perro abre con el peso; la de un gecko, con la temperatura y la humedad.</p>
+    <ul class="species">
+      <li class="casa"><span>Perro</span><picture><source type="image/webp" srcset="/chillpets/img/pet-perro-200.webp 200w, /chillpets/img/pet-perro-440.webp 440w" sizes="(max-width: 64rem) 22vw, 8rem"><img src="/chillpets/img/pet-perro.png" width="440" height="440" alt="" loading="lazy" decoding="async"></picture></li>
+      <li class="aire"><span>Gato</span><picture><source type="image/webp" srcset="/chillpets/img/pet-gato-200.webp 200w, /chillpets/img/pet-gato-440.webp 440w" sizes="(max-width: 64rem) 22vw, 8rem"><img src="/chillpets/img/pet-gato.png" width="440" height="440" alt="" loading="lazy" decoding="async"></picture></li>
+      <li class="follaje"><span>Loro</span><picture><source type="image/webp" srcset="/chillpets/img/pet-loro-200.webp 200w, /chillpets/img/pet-loro-440.webp 440w" sizes="(max-width: 64rem) 22vw, 8rem"><img src="/chillpets/img/pet-loro.png" width="440" height="440" alt="" loading="lazy" decoding="async"></picture></li>
+      <li class="agua"><span>Pez</span><picture><source type="image/webp" srcset="/chillpets/img/pet-pez-200.webp 200w, /chillpets/img/pet-pez-440.webp 440w" sizes="(max-width: 64rem) 22vw, 8rem"><img src="/chillpets/img/pet-pez.png" width="440" height="440" alt="" loading="lazy" decoding="async"></picture></li>
+      <li class="pradera"><span>Conejo</span><picture><source type="image/webp" srcset="/chillpets/img/pet-conejo-200.webp 200w, /chillpets/img/pet-conejo-440.webp 440w" sizes="(max-width: 64rem) 22vw, 8rem"><img src="/chillpets/img/pet-conejo.png" width="440" height="440" alt="" loading="lazy" decoding="async"></picture></li>
+      <li class="arena"><span>Tortuga</span><picture><source type="image/webp" srcset="/chillpets/img/pet-tortuga-200.webp 200w, /chillpets/img/pet-tortuga-440.webp 440w" sizes="(max-width: 64rem) 22vw, 8rem"><img src="/chillpets/img/pet-tortuga.png" width="440" height="440" alt="" loading="lazy" decoding="async"></picture></li>
+      <li class="arena"><span>Gecko</span><picture><source type="image/webp" srcset="/chillpets/img/pet-gecko-200.webp 200w, /chillpets/img/pet-gecko-440.webp 440w" sizes="(max-width: 64rem) 22vw, 8rem"><img src="/chillpets/img/pet-gecko.png" width="440" height="440" alt="" loading="lazy" decoding="async"></picture></li>
+      <li class="pradera"><span>Cobayo</span><picture><source type="image/webp" srcset="/chillpets/img/pet-cobayo-200.webp 200w, /chillpets/img/pet-cobayo-440.webp 440w" sizes="(max-width: 64rem) 22vw, 8rem"><img src="/chillpets/img/pet-cobayo.png" width="440" height="440" alt="" loading="lazy" decoding="async"></picture></li>
+      <li class="arena"><span>Serpiente</span><picture><source type="image/webp" srcset="/chillpets/img/pet-serpiente-200.webp 200w, /chillpets/img/pet-serpiente-440.webp 440w" sizes="(max-width: 64rem) 22vw, 8rem"><img src="/chillpets/img/pet-serpiente.png" width="440" height="440" alt="" loading="lazy" decoding="async"></picture></li>
+      <li class="follaje"><span>Rana</span><picture><source type="image/webp" srcset="/chillpets/img/pet-rana-200.webp 200w, /chillpets/img/pet-rana-440.webp 440w" sizes="(max-width: 64rem) 22vw, 8rem"><img src="/chillpets/img/pet-rana.png" width="440" height="440" alt="" loading="lazy" decoding="async"></picture></li>
+      <li class="refugio"><span>Erizo</span><picture><source type="image/webp" srcset="/chillpets/img/pet-erizo-200.webp 200w, /chillpets/img/pet-erizo-440.webp 440w" sizes="(max-width: 64rem) 22vw, 8rem"><img src="/chillpets/img/pet-erizo.png" width="440" height="440" alt="" loading="lazy" decoding="async"></picture></li>
+      <li class="casa"><span>Hurón</span><picture><source type="image/webp" srcset="/chillpets/img/pet-huron-200.webp 200w, /chillpets/img/pet-huron-440.webp 440w" sizes="(max-width: 64rem) 22vw, 8rem"><img src="/chillpets/img/pet-huron.png" width="440" height="440" alt="" loading="lazy" decoding="async"></picture></li>
+      <li class="agua"><span>Ajolote</span><picture><source type="image/webp" srcset="/chillpets/img/pet-ajolote-200.webp 200w, /chillpets/img/pet-ajolote-440.webp 440w" sizes="(max-width: 64rem) 22vw, 8rem"><img src="/chillpets/img/pet-ajolote.png" width="440" height="440" alt="" loading="lazy" decoding="async"></picture></li>
+      <li class="pradera"><span>Gallina</span><picture><source type="image/webp" srcset="/chillpets/img/pet-gallina-200.webp 200w, /chillpets/img/pet-gallina-440.webp 440w" sizes="(max-width: 64rem) 22vw, 8rem"><img src="/chillpets/img/pet-gallina.png" width="440" height="440" alt="" loading="lazy" decoding="async"></picture></li>
+      <li class="aire"><span>Caballo</span><picture><source type="image/webp" srcset="/chillpets/img/pet-caballo-200.webp 200w, /chillpets/img/pet-caballo-440.webp 440w" sizes="(max-width: 64rem) 22vw, 8rem"><img src="/chillpets/img/pet-caballo.png" width="440" height="440" alt="" loading="lazy" decoding="async"></picture></li>
+      <li class="refugio"><span>Tarántula</span><picture><source type="image/webp" srcset="/chillpets/img/pet-tarantula-200.webp 200w, /chillpets/img/pet-tarantula-440.webp 440w" sizes="(max-width: 64rem) 22vw, 8rem"><img src="/chillpets/img/pet-tarantula.png" width="440" height="440" alt="" loading="lazy" decoding="async"></picture></li>
+    </ul>
+    <p class="note">¿Cuidás a otro animal? Elegís «Otra especie», escribís cuál es y le ponés una foto. También podés usar una foto en lugar del dibujo y cambiar el hábitat de cada mascota.</p>
+  </div>
+</section>
+
+<section class="tight" id="habitat">
+  <div class="in">
+    <div class="panel wide arena">
+      <div class="copy">
+        <h2>Terrario: temperatura, humedad y mudas</h2>
+        <p class="lead">Para reptiles, ranas y tarántulas. Medís vos, lo anotás y queda con su fecha y hora.</p>
+        <div class="points two"><div><h3>Tus rangos, no los nuestros</h3><p>Cargás el mínimo y el máximo que te indicó tu veterinario o criador. Cada medición muestra si quedó dentro de lo que elegiste.</p></div><div><h3>Lado cálido y lado fresco</h3><p>Se anotan por separado, junto con la humedad.</p></div><div><h3>Mudas</h3><p>La fecha, si salió completa y una nota.</p></div><div><h3>Equipo</h3><p>Tubo UVB, filtro o calefactor: elegís cuándo cambiarlo y te avisa ese día.</p></div></div>
       </div>
-    </section>
+      <div class="shot"><div class="phone"><picture><source type="image/webp" srcset="/chillpets/img/app-terrario-360.webp 360w, /chillpets/img/app-terrario-720.webp 720w" sizes="(max-width: 48rem) 75vw, 18rem"><img src="/chillpets/img/app-terrario.jpg" width="720" height="1565" alt="Ficha de Sol, un gecko leopardo: lado cálido 32 °C, dentro del rango elegido, y lado fresco 25 °C." loading="lazy" decoding="async"></picture></div></div>
+    </div>
+  </div>
+</section>
 
-    <section id="especies">
-      <div class="in">
-        <ul class="scene-stats"><li><strong>1</strong>mascota en la versión gratis</li><li><strong>3</strong>plataformas: iPhone, iPad y Android</li><li><strong>Sin cuenta</strong>ni internet para usarla</li><li><strong>Sin anuncios</strong>ni seguimiento de tu actividad</li></ul>
-        <h2 style="margin-top:clamp(3rem,6vw,4.5rem)">Para todas las especies de la casa</h2>
-        <p class="lead">ChillPets está pensada también para reptiles, aves, peces y otros animales que viven en terrarios y acuarios.</p>
-        <div class="species"><div><h3>Perros, gatos y compañía</h3><p>Comida, medicación, higiene y limpieza con la frecuencia que elijas. Paseos y premios, al momento.</p></div><div><h3>Reptiles, ranas y tarántulas</h3><p>Temperatura, humedad, mudas y equipo del terrario, con los rangos que te dio tu veterinario.</p></div><div><h3>Peces y acuarios</h3><p>Temperatura del agua, pH, amoníaco, nitrito y nitrato, medición por medición.</p></div></div>
-        <p class="feature-note" style="margin-bottom:.5rem">Algunas de las mascotas que aparecen en la app y en su ficha:</p>
-        <ul class="chips" style="margin-top:0"><li>Perros</li><li>Gatos</li><li>Geckos</li><li>Serpientes</li><li>Ranas</li><li>Tarántulas</li><li>Loros y otras aves</li><li>Peces</li><li>Conejos</li></ul>
-        <p class="feature-note">Tus rangos, los que te dio tu veterinario. La app no inventa valores. Y el contacto de urgencias aclara qué especies atiende.</p>
+<section class="tight" id="acuario">
+  <div class="in">
+    <div class="panel wide flip agua">
+      <div class="copy">
+        <h2>Acuario: el agua, medición por medición</h2>
+        <p class="lead">Temperatura, pH, amoníaco, nitrito y nitrato. Si un valor queda fuera del rango que elegiste, se ve en rojo y con palabras.</p>
+        <div class="points"><div><h3>Los cambios de agua, en la lista</h3><p>Creás la tarea con la frecuencia que quieras y aparece en Hoy cuando toca.</p></div><div><h3>Sin valores inventados</h3><p>ChillPets no propone rangos ni pone puntajes de salud.</p></div></div>
       </div>
-    </section>
+      <div class="shot"><div class="phone android"><picture><source type="image/webp" srcset="/chillpets/img/app-acuario-360.webp 360w, /chillpets/img/app-acuario-720.webp 720w" sizes="(max-width: 48rem) 75vw, 18rem"><img src="/chillpets/img/app-acuario.jpg" width="720" height="1280" alt="Ficha de Bruma, un betta, en Android: agua a 26 °C, pH 7,2 y amoníaco 0,25 ppm, fuera de lo elegido." loading="lazy" decoding="async"></picture></div></div>
+    </div>
+  </div>
+</section>
 
-    <section class="alt" id="funciones">
-      <div class="in">
-        <h2>Todo el cuidado, en su lugar</h2>
-        <p class="lead">Qué toca ahora, qué viene después y qué ya se hizo, para cada mascota.</p>
-        <div class="feature phone">
-          <picture><source type="image/webp" srcset="/chillpets/img/ios-1-today-330.webp 330w, /chillpets/img/ios-1-today-660.webp 660w" sizes="(max-width: 48rem) 70vw, 19rem"><img src="/chillpets/img/ios-1-today-540.jpg" width="540" height="1173" alt="Captura de ChillPets en iPhone: pantalla Hoy con las mascotas de la casa (Tinta, Tino, Luna, Kiwi y Sol), los cuidados que quedan y las gotas para los oídos de Luna." loading="lazy" decoding="async"></picture><div><h2>Hoy, de un vistazo</h2><ul class="ticks"><li>Qué toca ahora, qué viene después y qué ya se hizo.</li><li>Un toque para marcar, desde la app, el aviso o el widget.</li><li>Todas las mascotas de la casa en la misma pantalla.</li></ul></div>
-        </div>
-        <div class="feature phone flip">
-          <div><h2>Un toque para marcar. El motivo, si querés</h2><ul class="ticks"><li>Si algo se omite, podés anotar por qué: no quiso comer, está mudando, lo indicó el veterinario.</li></ul></div><picture><source type="image/webp" srcset="/chillpets/img/ios-4-skip-330.webp 330w, /chillpets/img/ios-4-skip-660.webp 660w" sizes="(max-width: 48rem) 70vw, 19rem"><img src="/chillpets/img/ios-4-skip-540.jpg" width="540" height="1173" alt="Captura de ChillPets en iPhone: se omitió el humidificador del refugio y la app pregunta el motivo, con opciones como no quiso o indicado por el veterinario." loading="lazy" decoding="async"></picture>
-        </div>
-        <div class="feature phone">
-          <picture><source type="image/webp" srcset="/chillpets/img/ios-2-openhabitat-330.webp 330w, /chillpets/img/ios-2-openhabitat-660.webp 660w" sizes="(max-width: 48rem) 70vw, 19rem"><img src="/chillpets/img/ios-2-openhabitat-540.jpg" width="540" height="1173" alt="Captura de ChillPets en iPhone: hábitat de Sol, un gecko leopardo, con lado cálido, lado fresco y humedad comparados con los rangos cargados por el dueño." loading="lazy" decoding="async"></picture><div><h2>Pensada también para exóticos</h2><p>Hábitat y salud con tus propios rangos.</p><ul class="ticks"><li>Temperatura, humedad, mudas y equipo para reptiles, ranas y tarántulas.</li><li>Cada medición se compara con el rango que cargaste, y la app te avisa si queda fuera.</li><li>Rangos propios: la app no inventa valores.</li></ul></div>
-        </div>
-        <div class="feature phone flip">
-          <div><h2>El agua del acuario, medición por medición</h2><ul class="ticks"><li>Temperatura del agua, pH, amoníaco, nitrito y nitrato.</li><li>Un aviso claro cuando un valor queda fuera de tu rango.</li><li>Contacto de urgencias que aclara qué especies atiende.</li></ul></div><picture><source type="image/webp" srcset="/chillpets/img/ios-5-water-330.webp 330w, /chillpets/img/ios-5-water-660.webp 660w" sizes="(max-width: 48rem) 70vw, 19rem"><img src="/chillpets/img/ios-5-water-540.jpg" width="540" height="1173" alt="Captura de ChillPets en iPhone: hábitat de Bruma, un pez, con temperatura del agua, pH y amoníaco, y aviso cuando un valor queda fuera del rango cargado." loading="lazy" decoding="async"></picture>
-        </div>
-        <div class="feature phone">
-          <picture><source type="image/webp" srcset="/chillpets/img/ios-3-familyin-330.webp 330w, /chillpets/img/ios-3-familyin-660.webp 660w" sizes="(max-width: 48rem) 70vw, 19rem"><img src="/chillpets/img/ios-3-familyin-540.jpg" width="540" height="1173" alt="Captura de ChillPets en iPhone: pantalla de familia con quiénes cuidan, invitación por código y el registro de quién hizo cada cuidado." loading="lazy" decoding="async"></picture><div><h2>La familia al día, en iPhone y Android</h2><p>Parte de ChillPets Plus.</p><ul class="ticks"><li>Todos ven las mismas mascotas y quién hizo cada cosa.</li><li>Se invita con un código. Alcanza con que una persona tenga Plus.</li><li>Cada integrante usa el teléfono que tenga, iPhone o Android.</li></ul></div>
-        </div>
-        <div class="feature phone flip">
-          <div><h2>Cuánto gastás, mes a mes</h2><ul class="ticks"><li>Gastos por mes y por mascota, con planilla para exportar.</li><li>Cada moneda queda como la cargaste: la app nunca convierte monedas.</li></ul></div><picture><source type="image/webp" srcset="/chillpets/img/ios-6-expenses-330.webp 330w, /chillpets/img/ios-6-expenses-660.webp 660w" sizes="(max-width: 48rem) 70vw, 19rem"><img src="/chillpets/img/ios-6-expenses-540.jpg" width="540" height="1173" alt="Captura de ChillPets en iPhone: pantalla de gastos con el total del mes, gastos por categoría y por mascota." loading="lazy" decoding="async"></picture>
-        </div>
-        <div class="facts-grid tight"><div><h3>Comida y stock</h3><p>Comida, medicación, higiene y limpieza con la frecuencia que elijas. La app avisa cuando queda poco.</p></div><div><h3>Tratamientos</h3><p>Tratamientos con fecha de fin, para saber cuándo termina cada uno.</p></div><div><h3>Salud</h3><p>Vacunas, turnos, peso, signos vitales, historial de salud y documentos.</p></div><div><h3>Para el veterinario y quien la cuida</h3><p>Informe para el veterinario, hoja para quien la cuida y tarjeta de emergencia.</p></div><div><h3>Sin cuenta y sin internet</h3><p>Tus datos quedan en tu teléfono. La cuenta solo hace falta para compartir.</p></div><div><h3>Sin dosis ni diagnósticos</h3><p>ChillPets registra y recuerda. No diagnostica ni calcula dosis: seguí siempre las indicaciones de tu veterinario.</p></div></div>
+<section class="tight">
+  <div class="in duo">
+    <div class="panel casa" id="medicacion">
+      <h2>Medicación con principio y fin</h2>
+      <div class="points"><div><h3>«Día 3 de 7»</h3><p>Cada tratamiento con fecha de fin muestra en qué día va.</p></div><div><h3>La dosis, tal como la escribiste</h3><p>Con los horarios que elijas: todos los días, cada tantos días o algunos días de la semana.</p></div><div><h3>Si se atrasa</h3><p>Ves la hora que le tocaba. La app nunca sugiere duplicar una toma.</p></div></div>
+      <div class="shot"><div class="phone"><picture><source type="image/webp" srcset="/chillpets/img/app-tratamiento-360.webp 360w, /chillpets/img/app-tratamiento-720.webp 720w" sizes="(max-width: 48rem) 75vw, 18rem"><img src="/chillpets/img/app-tratamiento.jpg" width="720" height="1565" alt="Hoy muestra el antibiótico de Toto: 1 comprimido, día 3 de 7, con el botón Hecho." loading="lazy" decoding="async"></picture></div></div>
+    </div>
+    <div class="panel pradera" id="comida">
+      <h2>Comida: para cuántos días alcanza</h2>
+      <div class="points"><div><h3>Lo que hay en casa</h3><p>Alimento, latas, grillos u otro insumo, en la unidad que uses.</p></div><div><h3>Se descuenta solo</h3><p>Decís cuánto se gasta cada vez. Al marcar la tarea, baja la cantidad y se actualizan los días.</p></div><div><h3>Te avisa antes de que falte</h3><p>Elegís con cuántos días de margen. Cuando comprás, tocás «Compré más».</p></div></div>
+      <div class="shot"><div class="phone"><picture><source type="image/webp" srcset="/chillpets/img/app-comida-360.webp 360w, /chillpets/img/app-comida-720.webp 720w" sizes="(max-width: 48rem) 75vw, 18rem"><img src="/chillpets/img/app-comida.jpg" width="720" height="1565" alt="Pantalla Comida: a Toto le quedan 9 días de alimento seco; a Sol, grillos para 2 días." loading="lazy" decoding="async"></picture></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="tight" id="salud">
+  <div class="in">
+    <h2>La salud, ordenada para cuando te pregunten</h2>
+    <div class="health">
+      <div class="panel see follaje"><div class="phone"><picture><source type="image/webp" srcset="/chillpets/img/app-vacunas-360.webp 360w, /chillpets/img/app-vacunas-720.webp 720w" sizes="(max-width: 48rem) 75vw, 18rem"><img src="/chillpets/img/app-vacunas.jpg" width="720" height="1565" alt="Ficha de Toto en la parte de vacunas: turno de control anual el 5 de enero y pipeta antipulgas en 3 días." loading="lazy" decoding="async"></picture></div></div>
+      <div class="card"><img src="/chillpets/img/obj-jeringa.webp" width="60" height="60" alt="" loading="lazy" decoding="async"><h3>Vacunas y antiparasitarios</h3><p>La última vez y la próxima, con aviso cuando se acerca.</p></div>
+      <div class="card"><img src="/chillpets/img/obj-calendario.webp" width="60" height="60" alt="" loading="lazy" decoding="async"><h3>Turnos</h3><p>Motivo, lugar y nota. Aviso una hora, un día o una semana antes.</p></div>
+      <div class="card"><img src="/chillpets/img/obj-estetoscopio.webp" width="60" height="60" alt="" loading="lazy" decoding="async"><h3>Signos vitales</h3><p>Temperatura, pulso, respiración y glucosa, según la especie.</p></div>
+      <div class="card"><img src="/chillpets/img/obj-botiquin.webp" width="60" height="60" alt="" loading="lazy" decoding="async"><h3>Historial de salud</h3><p>Enfermedades, lesiones, cirugías y controles: cuándo empezaron y si ya pasaron.</p></div>
+      <div class="card full"><div><img src="/chillpets/img/obj-balanza.webp" width="60" height="60" alt="" loading="lazy" decoding="async"><h3>Peso</h3><p>Cada registro y un gráfico para ver cómo cambia.</p></div><div class="snip"><picture><source type="image/webp" srcset="/chillpets/img/det-peso-400.webp 400w, /chillpets/img/det-peso-800.webp 800w" sizes="(max-width: 48rem) 85vw, 24rem"><img src="/chillpets/img/det-peso.jpg" width="800" height="487" alt="Peso de Toto: 18,4 kg el 30 de diciembre, con un gráfico desde septiembre y el botón Pesar hoy." loading="lazy" decoding="async"></picture></div></div>
+      <div class="panel month refugio"><div><h3>El mes completo, de un vistazo</h3><p>Los días en que se hizo todo, lo que nadie marcó y lo que no se hizo, con su motivo. Si algo quedó mal, tocás «Corregir».</p></div><div class="phone"><picture><source type="image/webp" srcset="/chillpets/img/app-historial-360.webp 360w, /chillpets/img/app-historial-720.webp 720w" sizes="(max-width: 48rem) 75vw, 18rem"><img src="/chillpets/img/app-historial.jpg" width="720" height="1565" alt="Historial de Toto en diciembre: un calendario con los días en que se hizo todo, los que quedaron sin marcar y lo que no se hizo." loading="lazy" decoding="async"></picture></div></div>
+      <div class="card docs"><img src="/chillpets/img/obj-carpeta.webp" width="60" height="60" alt="" loading="lazy" decoding="async"><h3>Documentos</h3><p>Estudios, recetas y certificados. Sacás una foto, elegís una que ya tenías o sumás un PDF.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="tight" id="gastos">
+  <div class="in">
+    <div class="panel wide follaje">
+      <div class="copy">
+        <h2>Cuánto gastás, mes a mes</h2>
+        <p class="lead">Veterinario, medicación, comida, higiene, hábitat, accesorios y guardería. De una mascota o de toda la casa.</p>
+        <div class="points"><div><h3>Cada moneda por su lado</h3><p>Si pagaste algo en dólares y algo en pesos, ves dos totales. La app no convierte monedas.</p></div><div><h3>Tu planilla</h3><p>«Exportar planilla» arma un archivo con todos los gastos para abrir donde quieras.</p></div></div>
       </div>
-    </section>
+      <div class="shot"><div class="phone android"><picture><source type="image/webp" srcset="/chillpets/img/app-gastos-360.webp 360w, /chillpets/img/app-gastos-720.webp 720w" sizes="(max-width: 48rem) 75vw, 18rem"><img src="/chillpets/img/app-gastos.jpg" width="720" height="1280" alt="Gastos en Android: totales del mes en pesos y en dólares, por categoría, con el botón Exportar planilla." loading="lazy" decoding="async"></picture></div></div>
+    </div>
+  </div>
+</section>
 
-    <section id="capturas" aria-labelledby="capturas-titulo">
-      <div class="in">
-        <h2 id="capturas-titulo">ChillPets en iPhone y Android</h2>
-        <p class="lead">Las mismas pantallas en las dos plataformas. Las capturas están en español.</p>
-        <h3 class="shots-title">iPhone</h3>
-        <ul class="shots-phones"><li><figure><picture><source type="image/webp" srcset="/chillpets/img/ios-1-today-330.webp 330w, /chillpets/img/ios-1-today-660.webp 660w" sizes="(max-width: 48rem) 45vw, (max-width: 60rem) 30vw, 12rem"><img src="/chillpets/img/ios-1-today-540.jpg" width="540" height="1173" alt="Captura de ChillPets en iPhone: pantalla Hoy con las mascotas de la casa (Tinta, Tino, Luna, Kiwi y Sol), los cuidados que quedan y las gotas para los oídos de Luna." loading="lazy" decoding="async"></picture><figcaption>Toda la casa, todas las especies</figcaption></figure></li><li><figure><picture><source type="image/webp" srcset="/chillpets/img/ios-2-openhabitat-330.webp 330w, /chillpets/img/ios-2-openhabitat-660.webp 660w" sizes="(max-width: 48rem) 45vw, (max-width: 60rem) 30vw, 12rem"><img src="/chillpets/img/ios-2-openhabitat-540.jpg" width="540" height="1173" alt="Captura de ChillPets en iPhone: hábitat de Sol, un gecko leopardo, con lado cálido, lado fresco y humedad comparados con los rangos cargados por el dueño." loading="lazy" decoding="async"></picture><figcaption>Pensada también para exóticos</figcaption></figure></li><li><figure><picture><source type="image/webp" srcset="/chillpets/img/ios-3-familyin-330.webp 330w, /chillpets/img/ios-3-familyin-660.webp 660w" sizes="(max-width: 48rem) 45vw, (max-width: 60rem) 30vw, 12rem"><img src="/chillpets/img/ios-3-familyin-540.jpg" width="540" height="1173" alt="Captura de ChillPets en iPhone: pantalla de familia con quiénes cuidan, invitación por código y el registro de quién hizo cada cuidado." loading="lazy" decoding="async"></picture><figcaption>La familia al día, en iPhone y Android</figcaption></figure></li><li><figure><picture><source type="image/webp" srcset="/chillpets/img/ios-4-skip-330.webp 330w, /chillpets/img/ios-4-skip-660.webp 660w" sizes="(max-width: 48rem) 45vw, (max-width: 60rem) 30vw, 12rem"><img src="/chillpets/img/ios-4-skip-540.jpg" width="540" height="1173" alt="Captura de ChillPets en iPhone: se omitió el humidificador del refugio y la app pregunta el motivo, con opciones como no quiso o indicado por el veterinario." loading="lazy" decoding="async"></picture><figcaption>Un toque para marcar. El motivo, si querés</figcaption></figure></li><li><figure><picture><source type="image/webp" srcset="/chillpets/img/ios-5-water-330.webp 330w, /chillpets/img/ios-5-water-660.webp 660w" sizes="(max-width: 48rem) 45vw, (max-width: 60rem) 30vw, 12rem"><img src="/chillpets/img/ios-5-water-540.jpg" width="540" height="1173" alt="Captura de ChillPets en iPhone: hábitat de Bruma, un pez, con temperatura del agua, pH y amoníaco, y aviso cuando un valor queda fuera del rango cargado." loading="lazy" decoding="async"></picture><figcaption>El agua del acuario, medición por medición</figcaption></figure></li><li><figure><picture><source type="image/webp" srcset="/chillpets/img/ios-6-expenses-330.webp 330w, /chillpets/img/ios-6-expenses-660.webp 660w" sizes="(max-width: 48rem) 45vw, (max-width: 60rem) 30vw, 12rem"><img src="/chillpets/img/ios-6-expenses-540.jpg" width="540" height="1173" alt="Captura de ChillPets en iPhone: pantalla de gastos con el total del mes, gastos por categoría y por mascota." loading="lazy" decoding="async"></picture><figcaption>Cuánto gastás, mes a mes</figcaption></figure></li></ul>
-        <h3 class="shots-title">Android</h3>
-        <ul class="shots-phones"><li><figure><picture><source type="image/webp" srcset="/chillpets/img/android-1-today-330.webp 330w, /chillpets/img/android-1-today-660.webp 660w" sizes="(max-width: 48rem) 45vw, (max-width: 60rem) 30vw, 12rem"><img src="/chillpets/img/android-1-today-540.jpg" width="540" height="1080" alt="Captura de ChillPets en Android: pantalla Hoy con las mascotas de la casa (Tinta, Tino, Luna, Kiwi y Sol), los cuidados que quedan y las gotas para los oídos de Luna." loading="lazy" decoding="async"></picture><figcaption>Toda la casa, todas las especies</figcaption></figure></li><li><figure><picture><source type="image/webp" srcset="/chillpets/img/android-2-openhabitat-330.webp 330w, /chillpets/img/android-2-openhabitat-660.webp 660w" sizes="(max-width: 48rem) 45vw, (max-width: 60rem) 30vw, 12rem"><img src="/chillpets/img/android-2-openhabitat-540.jpg" width="540" height="1080" alt="Captura de ChillPets en Android: hábitat de Sol, un gecko leopardo, con lado cálido, lado fresco y humedad comparados con los rangos cargados por el dueño." loading="lazy" decoding="async"></picture><figcaption>Pensada también para exóticos</figcaption></figure></li><li><figure><picture><source type="image/webp" srcset="/chillpets/img/android-3-familyin-330.webp 330w, /chillpets/img/android-3-familyin-660.webp 660w" sizes="(max-width: 48rem) 45vw, (max-width: 60rem) 30vw, 12rem"><img src="/chillpets/img/android-3-familyin-540.jpg" width="540" height="1080" alt="Captura de ChillPets en Android: pantalla de familia con quiénes cuidan, invitación por código y el registro de quién hizo cada cuidado." loading="lazy" decoding="async"></picture><figcaption>La familia al día, en iPhone y Android</figcaption></figure></li><li><figure><picture><source type="image/webp" srcset="/chillpets/img/android-4-skip-330.webp 330w, /chillpets/img/android-4-skip-660.webp 660w" sizes="(max-width: 48rem) 45vw, (max-width: 60rem) 30vw, 12rem"><img src="/chillpets/img/android-4-skip-540.jpg" width="540" height="1080" alt="Captura de ChillPets en Android: se omitió el humidificador del refugio y la app pregunta el motivo, con opciones como no quiso o indicado por el veterinario." loading="lazy" decoding="async"></picture><figcaption>Un toque para marcar. El motivo, si querés</figcaption></figure></li><li><figure><picture><source type="image/webp" srcset="/chillpets/img/android-5-water-330.webp 330w, /chillpets/img/android-5-water-660.webp 660w" sizes="(max-width: 48rem) 45vw, (max-width: 60rem) 30vw, 12rem"><img src="/chillpets/img/android-5-water-540.jpg" width="540" height="1080" alt="Captura de ChillPets en Android: hábitat de Bruma, un pez, con temperatura del agua, pH y amoníaco, y aviso cuando un valor queda fuera del rango cargado." loading="lazy" decoding="async"></picture><figcaption>El agua del acuario, medición por medición</figcaption></figure></li><li><figure><picture><source type="image/webp" srcset="/chillpets/img/android-6-expenses-330.webp 330w, /chillpets/img/android-6-expenses-660.webp 660w" sizes="(max-width: 48rem) 45vw, (max-width: 60rem) 30vw, 12rem"><img src="/chillpets/img/android-6-expenses-540.jpg" width="540" height="1080" alt="Captura de ChillPets en Android: pantalla de gastos con el total del mes, gastos por categoría y por mascota." loading="lazy" decoding="async"></picture><figcaption>Cuánto gastás, mes a mes</figcaption></figure></li></ul>
+<section class="tight" id="actividades">
+  <div class="in">
+    <div class="panel wide flip pradera">
+      <div class="copy">
+        <h2>Actividades con cronómetro</h2>
+        <p class="lead">Tocás «Empezar» y el tiempo sigue corriendo aunque cierres la app. Al terminar podés sumar la distancia y un comentario.</p>
+        <ul class="acts"><li><img src="/chillpets/img/obj-correa.webp" width="32" height="32" alt="" loading="lazy" decoding="async">Pasear</li><li><img src="/chillpets/img/obj-pelota.webp" width="32" height="32" alt="" loading="lazy" decoding="async">Jugar</li><li><img src="/chillpets/img/obj-zapatilla.webp" width="32" height="32" alt="" loading="lazy" decoding="async">Correr</li><li><img src="/chillpets/img/obj-silbato.webp" width="32" height="32" alt="" loading="lazy" decoding="async">Aprender trucos</li><li><img src="/chillpets/img/obj-olas.webp" width="32" height="32" alt="" loading="lazy" decoding="async">Nadar</li><li><img src="/chillpets/img/obj-montura.webp" width="32" height="32" alt="" loading="lazy" decoding="async">Montar</li><li><img src="/chillpets/img/obj-jaula.webp" width="32" height="32" alt="" loading="lazy" decoding="async">Salir a explorar</li></ul>
+        <div class="points"><div><h3>Cada especie, las suyas</h3><p>Un perro nada, un caballo sale a montar, un conejo o una tortuga salen a explorar. A un pez no se le pide ejercicio.</p></div><div><h3>¿Ya la hicieron?</h3><p>La anotás después. La distancia la escribís vos: la app no usa tu ubicación.</p></div></div>
       </div>
-    </section>
+      <div class="shot"><div class="phone"><picture><source type="image/webp" srcset="/chillpets/img/app-actividad-360.webp 360w, /chillpets/img/app-actividad-720.webp 720w" sizes="(max-width: 48rem) 75vw, 18rem"><img src="/chillpets/img/app-actividad.jpg" width="720" height="1565" alt="Cronómetro en marcha en la pantalla Hoy: Pasear con Toto, con los botones Terminar y No guardar." loading="lazy" decoding="async"></picture></div></div>
+    </div>
+  </div>
+</section>
 
-    <section class="alt" id="planes" aria-labelledby="planes-titulo">
-      <div class="in">
-        <h2 id="planes-titulo">Gratis y Plus</h2>
-        <p class="lead">ChillPets es gratis para una mascota, con todo lo necesario para cuidarla. Plus es para quienes tienen varias mascotas o comparten el cuidado con su familia.</p>
-        <div class="plans">
-          <div class="plan">
-            <span class="plan-kicker">Gratis para siempre</span>
-            <h3>ChillPets Gratis</h3>
-            <p class="plan-sub">Para una mascota, sin pagar nada.</p>
-            <ul><li>Una mascota<small>Con sus recordatorios completos.</small></li><li>Recordatorios<small>Comida, medicación, cuidados y avisos de salud.</small></li><li>Historial<small>Todo lo registrado, día a día.</small></li><li>Tarjeta de emergencia<small>A mano cuando la necesitás.</small></li><li>Exportación<small>Tus datos, para llevártelos cuando quieras.</small></li><li>Hasta 10 documentos por mascota<small>Para guardar análisis, recetas o la cartilla.</small></li></ul>
-          </div>
-          <div class="plan plus">
-            <span class="plan-kicker">ChillPets Plus</span>
-            <h3>Todo lo de Gratis, y además</h3>
-            <p class="plan-sub">Para todas tus mascotas y para compartir en familia.</p>
-            <ul><li>Todas tus mascotas<small>Sin límite de una.</small></li><li>Documentos sin límite<small>Guardá todos los que necesites.</small></li><li>La familia<small>Compartí el cuidado con tu familia. Alcanza con que una persona tenga Plus.</small></li></ul>
-          </div>
-        </div>
-
-        <h3 class="shots-title" id="comparativa-titulo">Comparación: Gratis y Plus</h3>
-        <div class="compare-scroll" role="region" aria-labelledby="comparativa-titulo" tabindex="0">
-          <table class="compare plans-table" role="table">
-            <thead role="rowgroup"><tr role="row">
-              <th role="colheader" scope="col">Función</th>
-              <th role="colheader" scope="col">Gratis</th>
-              <th role="colheader" scope="col" class="plus">Plus</th>
-            </tr></thead>
-            <tbody role="rowgroup"><tr role="row"><th role="rowheader" scope="row">Mascotas</th><td role="cell" data-label="Gratis">1 mascota</td><td role="cell" class="plus" data-label="Plus">Todas tus mascotas</td></tr><tr role="row"><th role="rowheader" scope="row">Recordatorios</th><td role="cell" data-label="Gratis">Sí</td><td role="cell" class="plus" data-label="Plus">Sí</td></tr><tr role="row"><th role="rowheader" scope="row">Historial</th><td role="cell" data-label="Gratis">Sí</td><td role="cell" class="plus" data-label="Plus">Sí</td></tr><tr role="row"><th role="rowheader" scope="row">Tarjeta de emergencia</th><td role="cell" data-label="Gratis">Sí</td><td role="cell" class="plus" data-label="Plus">Sí</td></tr><tr role="row"><th role="rowheader" scope="row">Exportación</th><td role="cell" data-label="Gratis">Sí</td><td role="cell" class="plus" data-label="Plus">Sí</td></tr><tr role="row"><th role="rowheader" scope="row">Documentos</th><td role="cell" data-label="Gratis">Hasta 10 por mascota</td><td role="cell" class="plus" data-label="Plus">Sin límite</td></tr><tr role="row"><th role="rowheader" scope="row">Familia compartida</th><td role="cell" data-label="Gratis">—</td><td role="cell" class="plus" data-label="Plus">Sí. Alcanza con que una persona tenga Plus</td></tr></tbody>
-          </table>
-        </div>
-
-        <div class="after">
-          <h3>Cómo se consigue Plus</h3>
-          <p style="margin-bottom:0">Plus se ofrece por mes, por año o con un pago único, sin suscripción.</p>
-          <ul class="buy-options"><li>Por mes</li><li>Por año</li><li>Pago único</li></ul>
-          <p class="feature-note" style="margin-top:1rem">El precio se muestra en la app antes de comprar. El pago único incluye las funciones de Plus mientras ChillPets siga disponible.</p>
-        </div>
-
-        <div class="after">
-          <h3>¿Y si Plus termina?</h3>
-          <p><strong>No se borra nada. Tus datos siguen en tu teléfono.</strong></p>
-          <ul><li>Elegís una mascota activa, que sigue funcionando como siempre. Las demás quedan en solo lectura: las podés ver y exportar, pero no editar.</li><li>Los avisos de medicación, vacunas y turnos siguen siempre, para todas tus mascotas.</li><li>Los recordatorios de comida y de los demás cuidados de las mascotas extra siguen durante 7 días más y después se pausan.</li></ul>
-        </div>
+<section class="tight" id="estrellas">
+  <div class="in">
+    <div class="panel wide casa">
+      <div class="copy">
+        <h2>Cuidar suma estrellas</h2>
+        <p class="lead">Un juego para toda la casa. Un día sin terminar no resta, y si tu mascota está enferma o necesita descansar no se pierde nada.</p>
+        <dl class="earn">
+          <div><img src="/chillpets/img/obj-lista.webp" width="40" height="40" alt="" loading="lazy" decoding="async"><dt>Hacer una tarea</dt><dd>1 estrella</dd></div>
+          <div><img src="/chillpets/img/obj-pelota.webp" width="40" height="40" alt="" loading="lazy" decoding="async"><dt>Hacer una actividad</dt><dd>2 estrellas</dd></div>
+          <div><img src="/chillpets/img/obj-casa.webp" width="40" height="40" alt="" loading="lazy" decoding="async"><dt>Terminar todas las tareas del día</dt><dd>3 estrellas</dd></div>
+          <div><img src="/chillpets/img/obj-bandera.webp" width="40" height="40" alt="" loading="lazy" decoding="async"><dt>Cumplir un objetivo de la semana <span class="tag">Plus</span></dt><dd>10 estrellas</dd></div>
+        </dl>
+        <p class="small">La racha cuenta los días completos seguidos. Suman hasta tres actividades por mascota por día y tres objetivos por semana: más ejercicio, más comida o más medicación no dan más estrellas.</p>
       </div>
-    </section>
+      <div class="shot"><div class="phone"><picture><source media="(prefers-color-scheme: dark)" type="image/webp" srcset="/chillpets/img/app-estrellas-oscuro-360.webp 360w, /chillpets/img/app-estrellas-oscuro-720.webp 720w" sizes="(max-width: 48rem) 75vw, 18rem"><source type="image/webp" srcset="/chillpets/img/app-estrellas-360.webp 360w, /chillpets/img/app-estrellas-720.webp 720w" sizes="(max-width: 48rem) 75vw, 18rem"><img src="/chillpets/img/app-estrellas.jpg" width="720" height="1565" alt="Pantalla Estrellas: 153 en total, la semana con dos días completos y las últimas actividades." loading="lazy" decoding="async"></picture></div></div>
+    </div>
+    <div class="play">
+      <div class="card"><div><h3>Objetivos de la semana <span class="tag">Plus</span></h3><p>Veces, minutos o días con todas las tareas hechas. El número lo elegís vos.</p></div><div class="snip"><picture><source type="image/webp" srcset="/chillpets/img/det-objetivos-400.webp 400w, /chillpets/img/det-objetivos-800.webp 800w" sizes="(max-width: 48rem) 85vw, 24rem"><img src="/chillpets/img/det-objetivos.jpg" width="800" height="513" alt="Dos objetivos: Toto, pasear, 3 de 5 veces; Luna, 10 de 10 minutos, cumplido." loading="lazy" decoding="async"></picture></div></div>
+      <div class="card"><div><h3>13 medallas <span class="tag">Plus</span></h3><p>Desde la primera tarea hasta 30 días completos seguidos. Se ganan una vez y no se pierden.</p></div><div class="snip"><picture><source type="image/webp" srcset="/chillpets/img/det-medallas-400.webp 400w, /chillpets/img/det-medallas-800.webp 800w" sizes="(max-width: 48rem) 85vw, 24rem"><img src="/chillpets/img/det-medallas.jpg" width="800" height="543" alt="Seis medallas: las cuatro primeras ganadas y las de 7 y 30 días seguidos en camino." loading="lazy" decoding="async"></picture></div></div>
+      <div class="card"><div><h3>Quién ayudó <span class="tag">Plus</span></h3><p>Agregás a las personas de la casa en el mismo teléfono. Cada una toca su nombre antes de marcar y suma sus estrellas. Los chicos también pueden ayudar: cada botón dice con palabras qué hace.</p></div><div class="snip"><picture><source type="image/webp" srcset="/chillpets/img/det-quien-400.webp 400w, /chillpets/img/det-quien-800.webp 800w" sizes="(max-width: 48rem) 85vw, 24rem"><img src="/chillpets/img/det-quien.jpg" width="800" height="187" alt="«¿Quién está cuidando?»: Ana está elegida y tiene 39 estrellas." loading="lazy" decoding="async"></picture></div></div>
+    </div>
+  </div>
+</section>
 
-    <section id="privacidad">
-      <div class="in">
-        <h2>Tus datos, en tu teléfono</h2>
-        <div class="privacy-grid"><div><h3>Sin cuenta</h3><p>ChillPets funciona sin cuenta y sin internet. Lo que cargás de tus mascotas queda en tu teléfono.</p></div><div><h3>La cuenta, solo para la familia</h3><p>Solo hace falta una cuenta si querés compartir con tu familia. En ese caso, lo compartido se guarda en un servidor en São Paulo, Brasil.</p></div><div><h3>Sin publicidad</h3><p>No hay publicidad, no vendemos datos y no seguimos tu actividad.</p></div></div>
-        <p style="margin-top:2rem"><a href="/chillpets/privacidad/">Leer la política de privacidad</a></p>
-      </div>
-    </section>
+<section class="tight" id="emergencia">
+  <div class="in">
+    <h2>Lo importante, listo para otra persona</h2>
+    <div class="papers">
+      <div class="panel arena"><div><h3>Tarjeta de emergencia</h3><p>El botón SOS abre alergias, medicación, microchip y a quién llamar. El contacto de urgencias aclara qué especies atiende. Funciona sin conexión y se comparte como imagen o texto.</p></div><div class="phone"><picture><source type="image/webp" srcset="/chillpets/img/app-sos-360.webp 360w, /chillpets/img/app-sos-720.webp 720w" sizes="(max-width: 48rem) 75vw, 18rem"><img src="/chillpets/img/app-sos.jpg" width="720" height="1565" alt="Tarjeta de emergencia de Toto: alergia a la penicilina, medicación, microchip y teléfonos de urgencias y veterinaria." loading="lazy" decoding="async"></picture></div></div>
+      <div class="panel aire"><div><h3>Informe veterinario</h3><p>Un PDF con medicación y tomas dadas, síntomas anotados, peso, mediciones, vacunas y próximo turno. Para mostrar en la consulta o mandar antes.</p></div><div class="sheet"><picture><source type="image/webp" srcset="/chillpets/img/det-informe-400.webp 400w, /chillpets/img/det-informe-800.webp 800w" sizes="(max-width: 48rem) 85vw, 24rem"><img src="/chillpets/img/det-informe.jpg" width="800" height="1122" alt="Informe de Toto en PDF, con turnos, medicación activa, síntomas, peso y vacunas." loading="lazy" decoding="async"></picture></div></div>
+      <div class="panel refugio"><div><h3>Guía para cuidadores</h3><p>Elegís desde y hasta cuándo, y arma la rutina hora por hora, con turnos, tus notas y a quién llamar. También en PDF.</p></div><div class="sheet"><picture><source type="image/webp" srcset="/chillpets/img/det-guia-400.webp 400w, /chillpets/img/det-guia-800.webp 800w" sizes="(max-width: 48rem) 85vw, 24rem"><img src="/chillpets/img/det-guia.jpg" width="800" height="1119" alt="Guía «Cómo cuidar a Toto» en PDF, con la rutina por horario, el turno y una nota: la correa está detrás de la puerta." loading="lazy" decoding="async"></picture></div></div>
+    </div>
+  </div>
+</section>
 
-    <section class="alt" id="preguntas">
-      <div class="in">
-        <div class="qa">
-          <h2>Preguntas frecuentes</h2>
-          <details><summary>¿ChillPets es gratis?</summary><p>Sí. La versión gratis incluye una mascota con recordatorios, historial, tarjeta de emergencia y exportación, y hasta 10 documentos por mascota.</p></details><details><summary>¿Qué suma Plus?</summary><p>Todas tus mascotas, documentos sin límite y la familia compartida.</p></details><details><summary>¿Cómo se paga Plus?</summary><p>Por mes, por año o con un pago único, sin suscripción. El precio se muestra en la app antes de comprar.</p></details><details><summary>¿Qué pasa si dejo Plus?</summary><p>No se borra nada: elegís una mascota activa y las demás quedan en solo lectura. Los avisos de medicación, vacunas y turnos siguen.</p></details><details><summary>¿Los demás de la familia tienen que pagar Plus?</summary><p>No. Se invita con un código y alcanza con que una persona tenga Plus.</p></details><details><summary>¿Necesito una cuenta o internet?</summary><p>No. Tus datos quedan en tu teléfono. La cuenta solo hace falta para compartir con la familia.</p></details><details><summary>¿Sirve para reptiles, aves o peces?</summary><p>Sí. Está pensada para todas las especies: incluye temperatura, humedad, mudas y equipo para reptiles, ranas y tarántulas, y temperatura del agua, pH, amoníaco, nitrito y nitrato para acuarios.</p></details><details><summary>¿Calcula dosis o me dice qué darle a mi mascota?</summary><p>No. ChillPets registra y recuerda. No diagnostica ni calcula dosis: seguí siempre las indicaciones de tu veterinario.</p></details><details><summary>¿En qué dispositivos funciona?</summary><p>En iPhone, iPad y Android. La familia funciona entre iPhone y Android.</p></details><details><summary>¿Cuándo sale?</summary><p>Próximamente en App Store y Google Play.</p></details>
-        </div>
-      </div>
-    </section>
+<section class="tight" id="avisos">
+  <div class="in">
+    <h2>Te avisa a la hora, aunque no haya internet</h2>
+    <div class="quad">
+      <div class="card"><img src="/chillpets/img/obj-campana.webp" width="60" height="60" alt="" loading="lazy" decoding="async"><h3>Desde el mismo aviso</h3><p>Marcás «Hecho» o «No se hizo», o pedís que te avise de nuevo en 15 minutos.</p></div>
+      <div class="card"><img src="/chillpets/img/obj-jeringa.webp" width="60" height="60" alt="" loading="lazy" decoding="async"><h3>También por fechas</h3><p>Turnos, vacunas, equipo para cambiar y comida que se está terminando.</p></div>
+      <div class="card"><img src="/chillpets/img/obj-casa.webp" width="60" height="60" alt="" loading="lazy" decoding="async"><h3>Widget</h3><p>La próxima tarea en la pantalla de inicio, para marcarla con un toque.</p></div>
+      <div class="card"><img src="/chillpets/img/obj-calendario.webp" width="60" height="60" alt="" loading="lazy" decoding="async"><h3>En tu calendario</h3><p>Exportás las tareas y los turnos a un archivo que abre el calendario del teléfono.</p></div>
+    </div>
+  </div>
+</section>
 
-    <section class="final plain">
-      <div class="in">
-        <h2>Pronto, toda la casa en una sola lista</h2>
-        <ul class="cta">
-          <li><span class="soon"><strong>Próximamente · App Store</strong>iPhone y iPad</span></li>
-          <li><span class="soon"><strong>Próximamente · Google Play</strong>Android</span></li>
-        </ul>
-        <p class="fine">Gratis para una mascota, con Plus opcional. Sin cuenta, sin internet y sin publicidad.</p>
-        <p class="fine disclaimer">ChillPets registra y recuerda. No diagnostica ni calcula dosis: seguí siempre las indicaciones de tu veterinario.</p>
-      </div>
-    </section>
-  </main>
+<section class="tight" id="datos">
+  <div class="in data">
+    <div class="panel refugio">
+      <h2>Tus datos quedan en tu teléfono</h2>
+      <div class="points"><div><h3>Sin cuenta y sin servidor</h3><p>No hay registro, publicidad ni seguimiento de lo que hacés.</p></div><div><h3>Una copia cuando quieras</h3><p>Exportás todo a un archivo, con fotos y documentos, y lo importás en otro teléfono. Reemplaza lo que haya en él.</p></div><div><h3>Internet, solo para Plus</h3><p>La app consulta el estado de la compra con un identificador al azar, sin datos de tus mascotas.</p></div></div>
+      <p style="margin-top:1.5rem"><a href="/chillpets/privacidad/">Leer la política de privacidad</a></p>
+      <picture><source type="image/webp" srcset="/chillpets/img/pet-erizo-200.webp 200w, /chillpets/img/pet-erizo-440.webp 440w" sizes="11rem"><img class="beast erizo" src="/chillpets/img/pet-erizo.png" width="440" height="440" alt="" loading="lazy" decoding="async"></picture>
+    </div>
+    <div class="card">
+      <h2>En tu idioma y a tu medida</h2>
+      <div class="points"><div><h3>Fácil de leer</h3><p>Se adapta al tamaño de letra del teléfono, tiene modo oscuro y etiquetas para lectores de pantalla.</p></div><div><h3>Tus unidades</h3><p>Kilos o libras, Celsius o Fahrenheit, kilómetros o millas.</p></div><div><h3>20 idiomas</h3><p>Con el árabe de derecha a izquierda.</p></div></div>
+      <ul class="langs"><li lang="es">Español</li><li lang="en">English</li><li lang="pt-BR">Português (Brasil)</li><li lang="fr">Français</li><li lang="de">Deutsch</li><li lang="it">Italiano</li><li lang="nl">Nederlands</li><li lang="da">Dansk</li><li lang="nb">Norsk bokmål</li><li lang="fi">Suomi</li><li lang="el">Ελληνικά</li><li lang="ru">Русский</li><li lang="tr">Türkçe</li><li lang="ar">العربية</li><li lang="hi">हिन्दी</li><li lang="id">Bahasa Indonesia</li><li lang="ja">日本語</li><li lang="ko">한국어</li><li lang="zh-Hans">简体中文</li><li lang="zh-Hant">繁體中文</li></ul>
+    </div>
+  </div>
+</section>
 
-  <footer class="site-footer">
+<section class="tight" id="planes">
+  <div class="in">
+    <h2>Gratis y Plus</h2>
+    <p class="lead" style="margin-top:1rem">Gratis alcanza para cuidar a una mascota. Plus suma a las demás y la parte de juego que se comparte en casa.</p>
+    <table class="table">
+      <thead><tr><td></td><th scope="col">Gratis</th><th scope="col" class="p">Plus</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Mascotas</th><td>Una</td><td class="p">Todas las que tengas</td></tr>
+        <tr><th scope="row">Tareas, recordatorios y widget</th><td>Sí</td><td class="p">Sí</td></tr>
+        <tr><th scope="row">Historial, salud, hábitat y gastos</th><td>Sí</td><td class="p">Sí</td></tr>
+        <tr><th scope="row">SOS, informe veterinario y guía para cuidadores</th><td>Sí</td><td class="p">Sí</td></tr>
+        <tr><th scope="row">Copia y exportación</th><td>Sí</td><td class="p">Sí</td></tr>
+        <tr><th scope="row">Actividades, estrellas y racha</th><td>Sí</td><td class="p">Sí</td></tr>
+        <tr><th scope="row">Documentos</th><td>Hasta 10 por mascota</td><td class="p">Sin límite</td></tr>
+        <tr><th scope="row">Objetivos de la semana</th><td>No</td><td class="p">Sí</td></tr>
+        <tr><th scope="row">Medallas</th><td>No</td><td class="p">Sí</td></tr>
+        <tr><th scope="row">Quién ayudó</th><td>No</td><td class="p">Sí</td></tr>
+      </tbody>
+    </table>
+    <div class="pay">
+      <div class="card"><h3>Tres formas de pagar Plus</h3>
+        <ul><li>Por mes</li><li>Por año</li><li>Una sola vez, sin suscripción</li></ul>
+        <p class="small">El precio se muestra en la app antes de comprar.</p></div>
+      <div class="card"><h3>Si Plus termina, no se borra nada</h3>
+        <ul><li>Elegís una mascota activa. Las demás se pueden ver y exportar, pero no cambiar.</li><li>Los avisos de medicación, vacunas y turnos siguen para todas.</li><li>Los demás avisos de las otras mascotas se pausan a los 7 días.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="tight" id="preguntas">
+  <div class="in"><div class="faq">
+    <h2>Preguntas frecuentes</h2>
+    <details><summary>¿ChillPets es gratis?</summary><p>Sí, para una mascota: recordatorios, historial, hábitat, salud, gastos, actividades, estrellas, tarjeta de emergencia, exportación y hasta 10 documentos. Plus es opcional.</p></details>
+    <details><summary>¿Cuánto cuesta Plus?</summary><p>El precio se muestra en la app antes de comprar. Se puede pagar por mes, por año o una sola vez, sin suscripción.</p></details>
+    <details><summary>¿Necesito una cuenta o internet?</summary><p>No. Todo queda en tu teléfono y los avisos funcionan sin conexión. La app solo usa internet para Plus: consultar el estado de la compra.</p></details>
+    <details><summary>¿Puedo usarla en dos teléfonos a la vez?</summary><p>No: los datos no se sincronizan entre teléfonos. Podés pasar todo a otro teléfono con una copia, que reemplaza lo que haya en él. En un mismo teléfono, con Plus, cada persona puede tocar su nombre antes de marcar.</p></details>
+    <details><summary>¿Sirve para reptiles, aves o peces?</summary><p>Sí. Tiene temperatura, humedad, mudas y equipo para reptiles, ranas y tarántulas, y temperatura del agua, pH, amoníaco, nitrito y nitrato para acuarios. Si tu especie no está en la lista, elegís «Otra especie».</p></details>
+    <details><summary>¿Calcula dosis o me dice qué valores son buenos?</summary><p>No. ChillPets registra y recuerda. Las dosis, las porciones y los rangos los cargás vos, con lo que te indicó tu veterinario.</p></details>
+    <details><summary>¿Es una app para chicos?</summary><p>Está pensada para personas adultas y su casa. Los chicos pueden ayudar: cada botón dice con palabras qué hace.</p></details>
+    <details><summary>¿Qué pasa si dejo Plus?</summary><p>No se borra nada. Elegís una mascota activa y las demás quedan en solo lectura. Los avisos de medicación, vacunas y turnos siguen para todas.</p></details>
+    <details><summary>¿Qué teléfono necesito?</summary><p>Un iPhone o iPad con iOS o iPadOS 18, o un teléfono con Android 8.0, o versiones posteriores.</p></details>
+    <details><summary>¿Cuándo sale?</summary><p>Próximamente en App Store y Google Play.</p></details>
+  </div></div>
+</section>
+
+<section class="night">
+  <div class="in">
+    <div class="copy">
+      <h2>Con todo hecho, se hace de noche</h2>
+      <p class="lead">Mientras falta algo, en la app es de día. Cuando marcás la última tarea, la luz baja y tus mascotas descansan.</p>
+      <ul class="soon">
+        <li><strong>Próximamente en App Store</strong>iPhone y iPad</li>
+        <li><strong>Próximamente en Google Play</strong>Android</li>
+      </ul>
+      <p class="small">ChillPets registra y recuerda. No diagnostica ni calcula dosis: seguí siempre las indicaciones de tu veterinario.</p>
+    </div>
+    <div class="shot"><div class="phone"><picture><source type="image/webp" srcset="/chillpets/img/app-listo-360.webp 360w, /chillpets/img/app-listo-720.webp 720w" sizes="(max-width: 48rem) 75vw, 18rem"><img src="/chillpets/img/app-listo.jpg" width="720" height="1565" alt="Pantalla Hoy con todo hecho: «Todo listo por hoy», de noche, con el perro, el gato y el loro durmiendo." loading="lazy" decoding="async"></picture></div></div>
+    <div class="crew"><picture><source type="image/webp" srcset="/chillpets/img/pet-caballo-duerme-200.webp 200w, /chillpets/img/pet-caballo-duerme-440.webp 440w" sizes="11rem"><img src="/chillpets/img/pet-caballo-duerme.png" width="440" height="440" alt="" loading="lazy" decoding="async"></picture><picture><source type="image/webp" srcset="/chillpets/img/pet-perro-duerme-200.webp 200w, /chillpets/img/pet-perro-duerme-440.webp 440w" sizes="11rem"><img src="/chillpets/img/pet-perro-duerme.png" width="440" height="440" alt="" loading="lazy" decoding="async"></picture><picture><source type="image/webp" srcset="/chillpets/img/pet-conejo-duerme-200.webp 200w, /chillpets/img/pet-conejo-duerme-440.webp 440w" sizes="11rem"><img src="/chillpets/img/pet-conejo-duerme.png" width="440" height="440" alt="" loading="lazy" decoding="async"></picture></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="in">
+    <ul>
+      <li><a href="/chillpets/privacidad/">Privacidad</a></li>
+      <li><a href="/chillpets/terminos/">Términos</a></li>
+      <li><a href="mailto:stavitian@gmail.com">stavitian@gmail.com</a></li>
+      <li><a href="/">stavitian.github.io</a></li>
+    </ul>
     <p>ChillPets · © 2026 Santiago Tavitian</p>
-    <p><a href="/chillpets/privacidad/">Privacidad</a> · <a href="/chillpets/terminos/">Términos</a> · <a href="mailto:stavitian@gmail.com">stavitian@gmail.com</a> · <a href="/">stavitian.github.io</a></p>
-    <p class="small">Apple, iPhone, iPad y App Store son marcas de Apple Inc. Google Play y Android son marcas de Google LLC.</p>
-  </footer>
+    <p>Apple, iPhone, iPad y App Store son marcas de Apple Inc. Google Play y Android son marcas de Google LLC. Tipografía Geologica, con licencia <a href="/chillpets/fonts/Geologica-OFL.txt">SIL Open Font License</a>.</p>
+  </div>
+</footer>
 </body>
 </html>
