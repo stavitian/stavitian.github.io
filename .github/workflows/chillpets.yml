@@ -12,7 +12,7 @@ jobs:
     steps:
       - run: |
           ok=0
-          for p in "" en/ privacidad/ terminos/; do
+          for p in "" en/ privacidad/ terminos/ m/; do
             u="https://stavitian.github.io/chillpets/$p"
             if curl -fsSL --retry 3 --retry-delay 20 --retry-all-errors -m 30 -o pagina.html "$u" && grep -q "ChillPets" pagina.html; then echo "bien  $u"; else echo "::error::No abre $u"; ok=1; fi
           done

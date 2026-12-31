@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>ChillPets: abrir la ficha</title>
+<style>
+:root{color-scheme:light dark;--ink:#14201c;--muted:#56645f;--bg:#fff;--tap:#2446fb;--on:#fff}
+@media (prefers-color-scheme:dark){:root{--ink:#eef3f0;--muted:#a3b0ab;--bg:#0f1513;--tap:#9fb0ff;--on:#101828}}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 system-ui,sans-serif}
+main{max-width:26rem;margin:auto;padding:12vh 1.25rem 3rem;text-align:center}
+h1{font-size:1.75rem;line-height:1.2;margin:1rem 0 .5rem}p{margin:.5rem 0 1.5rem}.muted{color:var(--muted);font-size:1rem}
+.btn{display:block;padding:1rem;border-radius:18px;background:var(--tap);color:var(--on);font-weight:700;text-decoration:none}a{color:var(--tap)}[hidden]{display:none}
+</style></head><body><main>
+<img src="/chillpets/img/icon-120.webp" width="96" height="96" alt="">
+<section id="es"><h1 data-ok>Esta etiqueta es de una mascota</h1><h1 data-no hidden>Falta el código</h1>
+<div data-ok><p>Si es tuya, abrí su ficha en ChillPets.</p><a class="btn" href="/chillpets/">Abrir en ChillPets</a>
+<p class="muted">¿No pasa nada? La ficha se abre solo en el teléfono donde está cargada, con ChillPets instalada. Esta página no muestra ni guarda ningún dato.</p></div>
+<p data-no hidden>Escaneá de nuevo la etiqueta con la cámara del teléfono.</p><p><a href="/chillpets/">Qué es ChillPets</a></p></section>
+<section id="en" lang="en" hidden><h1 data-ok>This label belongs to a pet</h1><h1 data-no hidden>The code is missing</h1>
+<div data-ok><p>If it’s yours, open their profile in ChillPets.</p><a class="btn" href="/chillpets/en/">Open in ChillPets</a>
+<p class="muted">Nothing happens? The profile only opens on the phone it was added to, with ChillPets installed. This page doesn’t show or store any details.</p></div>
+<p data-no hidden>Scan the label again with your phone’s camera.</p><p><a href="/chillpets/en/">What is ChillPets</a></p></section>
+<script>
+// El id va después de #: el navegador no lo envía a ningún servidor.
+var id=location.hash.slice(1),ok=/^[A-Za-z0-9-]{1,64}$/.test(id);
+if(!/^es/i.test(navigator.language)){document.documentElement.lang='en';es.hidden=true;en.hidden=false}
+document.querySelectorAll('[data-ok]').forEach(function(e){e.hidden=!ok});
+document.querySelectorAll('[data-no]').forEach(function(e){e.hidden=ok});
+if(ok)document.querySelectorAll('.btn').forEach(function(a){a.href='chillpets://pet/'+id});
+</script>
+</main></body></html>
